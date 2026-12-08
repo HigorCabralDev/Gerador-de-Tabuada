@@ -1,60 +1,64 @@
-# 🧮 Tabuada-JS
+# 🧮 Gerador de Tabuada
 
-## 📖 Sobre o projeto
+Aplicação web desenvolvida com HTML, CSS e JavaScript que gera a tabuada de um número até o limite informado pelo usuário.
 
-O Tabuada-JS é uma aplicação web interativa desenvolvida com HTML, CSS e JavaScript, que permite gerar tabuadas de forma dinâmica e personalizada.
+## ✨ Funcionalidades
 
-O usuário pode informar um número e definir até qual multiplicador deseja calcular, visualizando os resultados diretamente na página, sem a necessidade de recarregá-la.
+- Geração instantânea da tabuada
+- Definição do número da tabuada
+- Definição do valor máximo do multiplicador
+- Atualização dos resultados sem recarregar a página
+- Substituição da tabuada anterior a cada novo cálculo
+- Multiplicador inicial de 10
 
-O projeto foi desenvolvido com o objetivo de aprimorar meus conhecimentos em desenvolvimento Front-end, lógica de programação e manipulação do DOM.
-
-## 🚀 Tecnologias utilizadas
+## 🖥️ Tecnologias utilizadas
 
 - HTML5
 - CSS3
 - JavaScript
 
-## ⚙️ Funcionalidades
+## 📸 Demonstração
 
-- Geração dinâmica de tabuadas.
-- Escolha do número a ser multiplicado.
-- Personalização do limite de multiplicação.
-- Atualização automática dos resultados.
-- Validação dos dados informados.
-- Interface simples e intuitiva.
-- Estilização com fundo em degradê.
+Digite o número desejado em **Tabuada do**, informe até qual número multiplicar em **Multiplicar até** e clique em **Calcular**.
 
-## 🧠 Conhecimentos aplicados
+Ao digitar `3` e manter o limite padrão de `10`, você obtém as operações abaixo.
 
-Durante o desenvolvimento deste projeto, pratiquei os seguintes conceitos:
+```text
+3 x 1 = 3
+3 x 2 = 6
+...
+3 x 10 = 30
+```
 
-- Manipulação do DOM.
-- Manipulação de eventos com `addEventListener`.
-- Captura de dados de formulários.
-- Estruturas de repetição.
-- Operações matemáticas.
-- Validação de dados.
-- Criação dinâmica de elementos HTML.
-- Estilização de interfaces com CSS.
+## 📁 Estrutura do projeto
 
-## 💻 Como utilizar
+```text
+7_TABUADA/
+├── README.md
+├── index.html
+├── css/
+│   └── style.css
+└── js/
+    └── scripts.js
+```
 
-1. Abra o arquivo `index.html` no navegador.
-2. Informe o número desejado.
-3. Defina até qual número deseja multiplicar.
-4. Clique no botão **Calcular**.
-5. Visualize a tabuada gerada automaticamente.
+## 🚀 Como executar
 
-## 🎯 Objetivo
+Abra o arquivo [index.html](index.html) no navegador. O projeto roda localmente com HTML, CSS e JavaScript.
 
-Consolidar meus conhecimentos em JavaScript e desenvolvimento Front-end por meio de um projeto prático, aplicando conceitos fundamentais para a criação de páginas web interativas e dinâmicas.
+## 🔧 Como funciona
 
-## 👨‍💻 Autor
+O formulário envia os dados para o JavaScript. O JavaScript converte os valores dos campos em números e interrompe o cálculo se algum campo estiver vazio ou tiver valor zero.
 
-**Higor Cabral Fernandes**
+A função `createTable` limpa os resultados anteriores e percorre um intervalo com `for`, criando uma linha para cada operação. A nova tabela é adicionada ao DOM por meio de `appendChild`.
 
-Estudante de Análise e Desenvolvimento de Sistemas e desenvolvedor Front-end em formação.
+## 📚 Conceitos praticados
 
----
-
-⭐ Projeto desenvolvido para fins de estudo, aprendizado e evolução profissional.
+- Estrutura semântica com HTML
+- Estilização com CSS e Flexbox
+- Manipulação do DOM
+- Eventos de formulário
+- Método `preventDefault()`
+- Template strings
+- Conversão de valores
+- Uso de `DOMParser`
